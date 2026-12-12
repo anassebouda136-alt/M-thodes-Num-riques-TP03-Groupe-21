@@ -11,9 +11,10 @@
 - `fig1_poisson_convergence.png` à `fig6_ondes_stabilite.png` : les 6 figures du TP.
 
 ## Membres du groupe et contributions (Groupe 21)
-- **ABDOURAHMAN Djabir (20241054)** : Programmation et tests de `poisson1d` (Q1–Q4), vérification du module Ondes et mise en forme du dépôt.
-- **BOUDA Abdoul Halim Anass (20240154)** : Programmation et tests de `chaleurFTCS` (Q5–Q9), export des tableaux CSV et analyse de stabilité.
-- **DIALLO Abdallah Alwawi (20240163)** : Programmation et tests de `ondes1d` (Q11–Q14), vérification des calculs à la main et rédaction de la conclusion.
+## Membres du groupe et contributions (Groupe 21)
+- **ABDOURAHMAN Djabir (20241054)** : Programmation et validation de `poisson1d` (tests affine, quadratique et transfert), tracé de la convergence spatiale en log-log (Figure 1), rédaction de la partie Poisson et relecture du rapport PDF.
+- **BOUDA Abdoul Halim Anass (20240154)** : Programmation de `chaleurFTCS` (mise à jour à tableaux séparés), analyse de stabilité ('r_cible = 0.4 vs '0.6', Figures 2 et 3), exportation des fichiers CSV, création du dépôt GitHub et rédaction du `README.md`.
+- **DIALLO Abdallah Alwawi (20240163)** : Programmation de `ondes1d` (initialisation avec facteur '1/2' et récurrence centrée), étude de convergence, transfert de d'Alembert ($t \le 0{,}28$) et contre-exemple CFL (Figures 4 à 6), et rédaction de la conclusion.
 
 ## Vérifications indépendantes
 Tous les résultats ont été exécutés et vérifiés dans Scilab 2025.1.0 :
