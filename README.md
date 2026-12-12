@@ -17,6 +17,6 @@
 - **DIALLO Abdallah Alwawi (20240163)** : Programmation de `ondes1d` (initialisation avec facteur '1/2' et récurrence centrée), étude de convergence, transfert de d'Alembert ($t \le 0{,}28$) et contre-exemple CFL (Figures 4 à 6), et rédaction de la conclusion.
 
 ## Vérifications indépendantes
-Tous les résultats ont été exécutés et vérifiés dans Scilab 2025.1.0 :
+Une assistance par IA a été utilisée la structurations des scripts Scilab. Tous les résultats ont été exécutés et vérifiés dans Scilab 2025.1.0 :
 - Calculs à la main sur `N = 4` pour Poisson (`[0; 0.4375; 0.75; 0.9375; 1]`), FTCS (`0.765685...` et `0.36`) et Ondes (`0.8125483`).
 - Vérification de l'erreur sur le test affine (`4.441D-16`), du transfert Poisson (`0.0082654`), des ordres de convergence proches de `2` et des contre-exemples instables (`r_cible = 0.6` et `nu_cible = 1.1`).
